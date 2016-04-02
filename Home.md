@@ -1,1 +1,1 @@
-Welcome to the RP2-Framework wiki!
+Welcome to the RP2-Framework-Wiki. Please have a look to the [FAQ](https://github.com/ADoebeling/RP2-Framework/wiki/FAQ)
