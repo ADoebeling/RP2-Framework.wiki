@@ -1,6 +1,6 @@
 ## Extension DomainExport
 
-**Ich kann mich nicht anmelden, es kommt immer wieder das Anmeldefenster. Muss ich irgendwo in der Konfiguration noch etwas ändern?**
+**[Ich kann mich nicht anmelden, es kommt immer wieder das Anmeldefenster. Muss ich irgendwo in der Konfiguration noch etwas ändern?](https://www.df.eu/forum/project.php?issueid=1654#note11523)**
 * Es wird i. d. R. keine Config benötigt
 * Damit die HTTP-Auth funktioniert, muss das .htaccess-File vorhanden sein. Das liegt im Repo, ist das mit übernommen?
 * Hat der Benutzer mit dem Du Dich authentifizierst API-Rechte freigeschaltet? (RP² -> Gruppen -> Wenn Du "admin" bist "admin" öffnen -> Alle Haken bei bbDomain gesetzt? Behelfsweise ggf. mal alle Haken setzen, auch wenn ich die anderen Module eg. nicht brauche)
