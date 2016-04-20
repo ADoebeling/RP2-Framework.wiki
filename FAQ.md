@@ -8,4 +8,3 @@
 * Liegt das Script auf oberster ebene einer Domain?
 * Das Script fordert https. Idealerweise also unter einer Subdomain mit Wildcard-Zertifikat betreiben, sonst die dF-Standard-Meldung wegklicken
 * Das Script muss auf dem Server in dem Auftrag betrieben werden, in dem das RP² betrieben wird
-* Mein Logging ist leider noch optimierungsfähig, aber was wird in der logs/ gemeldet?
